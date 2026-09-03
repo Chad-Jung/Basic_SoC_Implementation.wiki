@@ -1,1 +1,0 @@
-[1. Digital_Systems_Design_Using_Verilog](https://github.com/Chad-Jung/Basic_SoC_Implementation/wiki/1.-Digital_Systems_Design_Using_Verilog)
